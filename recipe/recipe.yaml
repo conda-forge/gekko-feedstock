@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: gekko
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/gekko/gekko-${{ version }}.tar.gz
-  sha256: 7246db2d19cec50696721d9ce23ee839b13bb978f525ae5277d93604b865b39b
+  sha256: 8d36c9b71e454e6ae43693ff6abfe61d82da6674041fca0ed0a4f561eddf3fbd
 
 build:
   number: 0
